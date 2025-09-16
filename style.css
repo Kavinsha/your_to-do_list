@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #dc7373, #a86ea6);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 50px 20px;
+  color: #fff;
+}
+
+.container {
+  background: rgba(0,0,0,0.8);
+  padding: 30px;
+  border-radius: 15px;
+  width: 700px;
+  max-width: 100%;
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.6);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ececec;
+}
+
+.add-task, .search-filter {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-filter input,select{
+  background-color: rgb(174, 170, 170);
+}
+
+.search-filter input::placeholder{
+  color: white;
+}
+
+.search-filter select{
+  color: white;
+}
+
+input, select {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+button {
+  padding: 10px 15px;
+  background: #ef476f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s, background 0.3s;
+}
+
+button:hover {
+  background: #e71212;
+  transform: scale(1.05);
+}
+
+ul {
+  list-style: none;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background:#3f3f3f;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+li.completed span.task-text {
+  text-decoration: line-through;
+  color: #ff0000;
+}
+
+.task-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.task-date {
+  font-size: 12px;
+  color: #ffffff;
+}
+
+li button {
+  background: #ef476f;
+  color: #fff;
+  padding: 5px 10px;
+}
+
+li button:hover {
+  background: #e71212;
+}
